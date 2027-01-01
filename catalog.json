@@ -1,30 +1,7 @@
 {
   "format": 1,
-  "latest": "14.2.0.152",
-  "releases": [
-    {
-      "version": "14.2.0.152",
-      "date": "2026-12-31",
-      "notesAr": "تحسين إدارة المخزون والتسويات الذكية، وتبسيط عرض أرصدة الأصناف، وتحسين تصميم تذاكر الكاشير.",
-      "notesEn": "Improved inventory management, smart stock reconciliation, simplified stock balance display, and enhanced POS receipts.",
-      "files": [
-        {
-          "kind": "setup",
-          "name": "SANAD-14.2.0.152-setup.exe",
-          "size": 11916872,
-          "sha256": "89eb1d776d34b1a6821794cdb3373d317c44013fa1b24b83d5244513559747da",
-          "url": "https://github.com/fuadyounis21/sanad-downloads/releases/download/sanad-14.2.0.152/SANAD-14.2.0.152-setup.exe"
-        },
-        {
-          "kind": "update",
-          "name": "SANAD-14.2.0.152-update.exe",
-          "size": 11028225,
-          "sha256": "57a8fb468a63d258fb70bfeba07f487923b1cb13e75fabac7131556c53d05aed",
-          "url": "https://github.com/fuadyounis21/sanad-downloads/releases/download/sanad-14.2.0.152/SANAD-14.2.0.152-update.exe"
-        }
-      ]
-    }
-  ],
+  "latest": null,
+  "releases": [],
   "content": {
     "supportEmail": "",
     "supportPhone": "",
