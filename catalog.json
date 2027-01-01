@@ -1,7 +1,29 @@
 {
   "format": 1,
-  "latest": "14.2.0.153",
+  "latest": "14.2.0.154",
   "releases": [
+    {
+      "version": "14.2.0.154",
+      "date": "2027-01-01",
+      "notesAr": "مثبت شامل لجميع متطلبات تشغيل سند وتثبيتها تلقائيًا دون الحاجة للإنترنت أثناء التثبيت، وإمكانية اختيار العملة الأساسية للمنشأة، مع توفير تحديث خفيف للمستخدمين الحاليين.",
+      "notesEn": "All-in-one offline installer with automatic prerequisite installation, customizable base currency for each business, and a lightweight update for existing users.",
+      "files": [
+        {
+          "kind": "setup",
+          "name": "SANAD-14.2.0.154-setup.exe",
+          "size": 765727693,
+          "sha256": "085621f624070ea288c9385dd88286906d069b840386f7616a1d15be1d96b334",
+          "url": "https://github.com/fuadyounis21/sanad-downloads/releases/download/sanad-14.2.0.154/SANAD-14.2.0.154-setup.exe"
+        },
+        {
+          "kind": "update",
+          "name": "SANAD-14.2.0.154-update.exe",
+          "size": 10909019,
+          "sha256": "26a4af8bda775d59d8b6b4bab759a79837eb83a6f5c8e9d9e832a2279a68172e",
+          "url": "https://github.com/fuadyounis21/sanad-downloads/releases/download/sanad-14.2.0.154/SANAD-14.2.0.154-update.exe"
+        }
+      ]
+    },
     {
       "version": "14.2.0.153",
       "date": "2027-01-01",
