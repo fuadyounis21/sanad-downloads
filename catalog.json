@@ -1,7 +1,30 @@
 {
   "format": 1,
-  "latest": null,
-  "releases": [],
+  "latest": "14.2.0.153",
+  "releases": [
+    {
+      "version": "14.2.0.153",
+      "date": "2027-01-01",
+      "notesAr": "معالج تثبيت وتحديث بتصميم عصري، وتحسين تجربة الكاشير، واختيار وسيلة الدفع الافتراضية لكل وردية، وإظهار اسم المنشأة المرخصة، وتحسين توافق أدوات البناء.",
+      "notesEn": "Redesigned installation and update wizards, improved POS experience, per-shift default payment selection, licensed business identification, and improved build compatibility.",
+      "files": [
+        {
+          "kind": "setup",
+          "name": "SANAD-14.2.0.153-setup.exe",
+          "size": 11756275,
+          "sha256": "95404a7943c35def25007a0ea2de7f7fc5989625c6262e30128a7b927b1fad26",
+          "url": "https://github.com/fuadyounis21/sanad-downloads/releases/download/sanad-14.2.0.153/SANAD-14.2.0.153-setup.exe"
+        },
+        {
+          "kind": "update",
+          "name": "SANAD-14.2.0.153-update.exe",
+          "size": 10928322,
+          "sha256": "b0a5ddc3f4d1ec04aaa478ec649c23eb0661eeb61fbeea7e39222d630c46d4da",
+          "url": "https://github.com/fuadyounis21/sanad-downloads/releases/download/sanad-14.2.0.153/SANAD-14.2.0.153-update.exe"
+        }
+      ]
+    }
+  ],
   "content": {
     "supportEmail": "",
     "supportPhone": "",
